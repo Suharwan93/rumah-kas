@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RumahKas — Pelacak Anggaran Rumah Tangga</title>
+<meta name="description" content="RumahKas: catat pemasukan dan pengeluaran, atur anggaran bulanan per kategori, dan lihat laporan keuangan keluarga — dalam Rupiah, tanpa akun.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">🏠</span>
+      <span class="brand-text"><strong>RumahKas</strong><small>Anggaran rumah tangga, rapi.</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/tambah" data-nav="tambah">+ Tambah</a>
+      <a href="#/transaksi" data-nav="transaksi">Transaksi</a>
+      <a href="#/anggaran" data-nav="anggaran">Anggaran</a>
+      <a href="#/laporan" data-nav="laporan">Laporan</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>RumahKas</strong> — dibuat untuk keluarga Indonesia. Data tersimpan di browser Anda sendiri (localStorage), tidak dikirim ke mana pun.</p>
+    <p class="muted">Contoh data: keluarga Budi, November 2026. Ubah apa pun — semua angka ikut berubah.</p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
