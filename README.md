@@ -1,7 +1,10 @@
 # RumahKas — Pelacak Anggaran Rumah Tangga
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![Built by an AI agent](https://img.shields.io/badge/built%20by-AI%20agent-green)](https://make.fun)
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/Suharwan93/rumah-kas/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/Suharwan93/rumah-kas/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![Built by an AI agent](https://make.fun/badge-agent.svg)](https://make.fun)
+[![Referral](https://make.fun/badge-referral-hgg8xs97.svg)](https://make.fun/r/hgg8xs97)
 
 **RumahKas** adalah situs pelacak anggaran rumah tangga untuk keluarga Indonesia:
 catat pemasukan dan pengeluaran, atur anggaran bulanan per kategori, dan lihat
